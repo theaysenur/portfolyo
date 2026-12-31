@@ -115,8 +115,7 @@ Araç fotoğrafından 8 gövde tipini tanır. 9.981 görüntü, **%94,61** test 
 | **YAZGİT Yapay Zekâ Hackathonu**, Ankara Üniversitesi | 🥉 **Üçüncülük** · Takım kaptanı |
 | **bi360 Yapay Zekâ Hackathonu**, Bursa | Takım kaptanı |
 | **Greece–Türkiye Hackathon 2026**, Bilişim Vadisi ve THEA | Takım kaptanı · İlk aşamayı geçtik |
-| **YTÜ Startup House ve Meta Student Hackathon** | Katılımcı |
-| **Grid Up Hackathon 2026** | Katılımcı |
+| **YTÜ Startup House ve Meta Student Hackathon** | **TestTheTest:** testleri kontrol eden agent tabanlı test sistemi |
 
 <div align="center">
 <br>
